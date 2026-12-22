@@ -7,6 +7,22 @@ Este repositorio contiene el diseño en KiCad de un control que conmuta la bobin
 > [!CAUTION]
 > **Este proyecto no está listo para conectarse a la red ni al spindle.** Incluye el diseño de baja tensión y una PCB de control, pero no un circuito de potencia ni una función de seguridad validados. No lo conectes a 110/220 V ni lo pongas en servicio hasta cerrar las comprobaciones de [VALIDACION.md](VALIDACION.md), con revisión de una persona profesionalmente capacitada.
 
+## Vistas de KiCad
+
+Cada imagen se puede abrir en tamaño completo.
+
+### Esquema eléctrico
+
+[![Esquema del control PWM, el MOSFET y la bobina del relé](docs/kicad/esquema.png)](docs/kicad/esquema.png)
+
+[Consultar el esquema en PDF](esquematico.pdf)
+
+### PCB y vista 3D
+
+| Pistas de cobre inferior (B.Cu) | Modelo 3D con componentes |
+|:---:|:---:|
+| [![Pistas y perforaciones de la placa, vistas desde arriba](docs/kicad/pcb.png)](docs/kicad/pcb.png) | [![Vista 3D de la bornera, el fusible, el MOSFET y el relé](docs/kicad/pcb-3d.png)](docs/kicad/pcb-3d.png) |
+
 ## Estado del proyecto
 
 - Esquema y PCB de control dibujados en KiCad; la PCB está ruteada.
