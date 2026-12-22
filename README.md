@@ -4,6 +4,12 @@
 
 Este repositorio contiene el diseño en KiCad de un control que conmuta la bobina de un relé desde la señal PWM de la CNC. Está pensado para ordenar el encendido y apagado del spindle por G-code; **no controla su velocidad**.
 
+### CNC de referencia
+
+El circuito está pensado para la Genmitsu 3030 PROVer Ultra.
+
+[![Genmitsu 3030 PROVer Ultra](https://m.media-amazon.com/images/S/aplus-media-library-service-media/997baeee-8207-4240-9951-cf838b7c8dc9.__CR0%2C0%2C1464%2C600_PT0_SX1464_V1___.jpg)](https://manuals.plus/asin/B0G4DXP9N3)
+
 **Diseño en desarrollo.** El prototipo aún no está terminado y quedan [pruebas de validación pendientes](VALIDACION.md).
 
 ## Vistas de KiCad
