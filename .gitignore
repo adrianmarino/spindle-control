@@ -1,0 +1,14 @@
+# KiCad: preferencias locales de la interfaz y archivos de bloqueo
+*.kicad_prl
+*.lck
+
+# Copias de respaldo e historial local
+*-backups/
+.history/
+
+# Archivos temporales y de editor
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db

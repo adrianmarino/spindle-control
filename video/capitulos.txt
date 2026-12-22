@@ -1,0 +1,11 @@
+Tiempos aproximados de los capítulos (sincronización por pausas del audio):
+00:00 — Objetivo
+00:18 — J1: CNC
+00:40 — F1: alimentación protegida
+01:07 — R1 y R2: compuerta
+01:27 — Q1: MOSFET
+01:48 — J3 y K1: bobina
+02:08 — D1: rueda libre
+02:30 — K1: aislamiento y contactos
+02:56 — M3 / M5: estados digitales
+03:22 — Pruebas antes de conectar

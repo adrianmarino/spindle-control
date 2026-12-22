@@ -1,0 +1,18 @@
+{
+  "J1:1": "+12V_CNC",
+  "F1:1": "+12V_CNC",
+  "F1:2": "COIL_P",
+  "J1:2": "PWM_CNC",
+  "R1:1": "PWM_CNC",
+  "J1:3": "GND_CNC",
+  "R1:2": "GATE",
+  "Q1:1": "GATE",
+  "R2:1": "GATE",
+  "R2:2": "GND_CNC",
+  "Q1:3": "GND_CNC",
+  "Q1:2": "COIL_N",
+  "K1:1": "COIL_P",
+  "D1:1": "COIL_P",
+  "K1:2": "COIL_N",
+  "D1:2": "COIL_N"
+}

@@ -1,0 +1,29 @@
+1. Objetivo
+Este circuito permite encender y apagar el spindle de setecientos diez vatios de la Genmitsu treinta treinta Prover Ultra mediante comandos de la máquina. La velocidad seguirá ajustándose manualmente. Vamos a recorrer el esquema por partes, sin mezclar la electrónica de control con la tensión de red.
+
+2. J1: conector de la CNC
+Empezamos por el conector jota uno. Utilizamos la alimentación de doce voltios del puerto láser, la masa común, y la señal pe doble u eme. La documentación del fabricante respalda esta arquitectura. El orden de pines de nuestro conector es una asignación del diseño, no el orden físico del puerto de la máquina. Se debe comprobar antes de conectar.
+
+3. F1: protección de rama
+La alimentación de doce voltios pasa por el fusible efe uno, de doscientos cincuenta miliamperios provisionalmente. Desde allí llega directamente al positivo de la bobina, pin uno de jota tres. Eliminamos el conector de permiso externo. La parada original deberá llevar el pe doble u eme a cero, sin rearranque automático. Este circuito no sustituye una protección de seguridad independiente.
+
+4. R1 y R2
+Ahora seguimos la señal de control. La resistencia erre uno, de un kiloohmio, limita la corriente transitoria hacia la compuerta del transistor. Erre dos, de cuarenta y siete kiloohmios, mantiene esa compuerta a masa cuando la señal queda desconectada o flotante. Así el estado nominal ante una entrada abierta es apagado.
+
+5. Q1: MOSFET
+El transistor cu uno es un mosfet canal ene, i erre ele zeta cuarenta y cuatro ene. Cuando recibe cinco voltios en la entrada, su compuerta queda cerca de cuatro coma nueve voltios y conduce. La corriente de la bobina circula desde los doce voltios, a través del relé, y vuelve a masa por el transistor. Con cero voltios, el transistor no conduce.
+
+6. K1: bobina del relé
+El relé propuesto es el Omron ge cuatro a, uno a, e, con bobina de doce voltios. Consume setenta y cinco miliamperios nominales. Jota tres conecta la bobina externa. Sus dos contactos de potencia son independientes de la bobina. Un relé con la bobina correcta no debe confundirse con una versión de veinticuatro voltios.
+
+7. D1: rueda libre
+El diodo de uno ene cuatro mil siete se instala cerca de la bobina, en paralelo con ella, con la raya hacia el positivo de doce voltios. Al apagar el transistor, el diodo permite que se disipe la energía de la bobina y limita el pico de tensión. Su presencia puede aumentar el tiempo de liberación del relé; la parada debe verificarse físicamente.
+
+8. Aislamiento y potencia
+Los contactos normalmente abiertos del relé son los que conmutan la alimentación externa del spindle. No existe conexión conductora intencionada entre los contactos y la bobina. El fabricante especifica una rigidez dieléctrica de cuatro mil quinientos voltios entre ambos. Los ciento diez voltios no deben entrar a la placa de control. El relé no es por sí solo un dispositivo de parada de emergencia.
+
+9. Encendido y apagado
+El comando eme tres, con el valor de ese igual al máximo configurado en el parámetro treinta, debe producir una señal continua alta. El comando eme cinco debe llevarla a cero. El circuito directo está pensado solamente para cero o cien por ciento de ciclo útil. Una señal intermedia puede mantener el relé activado o hacerlo vibrar. Por eso hay que impedir cambios de velocidad y comprobar el comportamiento del firmware.
+
+10. Comprobaciones antes de usar
+Antes de conectar el motor, comprobamos el pinout, la corriente disponible, el nivel alto y bajo, el encendido de la placa, el reinicio, el corte de comunicación, y la parada de emergencia. Verificamos con el spindle desconectado que no haya arranque inesperado y que la recuperación requiera una nueva orden. También confirmamos la corriente real de arranque del motor y su compatibilidad con cincuenta hercios. El esquema ha sido revisado en software, pero necesita estas pruebas físicas antes de instalarlo.

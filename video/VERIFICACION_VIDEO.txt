@@ -1,0 +1,5 @@
+Vídeo Rev E: 1920x1080, H.264, AAC mono, 234,8 s, 10 capítulos.
+Todas las ampliaciones proceden del PDF de KiCad Rev E, no de la versión previa.
+La narración de F1 fue regenerada mediante IA con el guion corregido; los otros nueve capítulos conservan la narración compatible de Rev D. Se ajustó el silencio final del capítulo para preservar los tiempos.
+Comprobaciones: ffprobe confirmó pistas y duración; FFmpeg decodificó por completo sin errores; se inspeccionaron las diez escenas renderizadas y los cuadros del vídeo de las secciones modificadas.
+La sincronización se verificó por tiempos y pausas de audio. No se dispone de escucha directa de la narración.
