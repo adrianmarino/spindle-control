@@ -4,8 +4,7 @@
 
 Este repositorio contiene el diseño en KiCad de un control que conmuta la bobina de un relé desde la señal PWM de la CNC. Está pensado para ordenar el encendido y apagado del spindle por G-code; **no controla su velocidad**.
 
-> [!CAUTION]
-> **Este proyecto no está listo para conectarse a la red ni al spindle.** Incluye el diseño de baja tensión y una PCB de control, pero no un circuito de potencia ni una función de seguridad validados. No lo conectes a 110/220 V ni lo pongas en servicio hasta cerrar las comprobaciones de [VALIDACION.md](VALIDACION.md), con revisión de una persona profesionalmente capacitada.
+**Diseño en desarrollo.** El prototipo aún no está terminado y quedan [pruebas de validación pendientes](VALIDACION.md).
 
 ## Vistas de KiCad
 
