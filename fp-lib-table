@@ -1,3 +1,5 @@
 (fp_lib_table (version 7)
   (lib (name "Relay_G4A")(type "KiCad")(uri "${KIPRJMOD}/Omron_G4A_KiCad/Relay_G4A.pretty")(options "")(descr "Omron G4A"))
+(lib (name "Sanyou")(type "KiCad")(uri "${KIPRJMOD}/Sanyou.pretty")(options "")(descr "SFK"))
+  (lib (name "Spindle")(type "KiCad")(uri "${KIPRJMOD}/Spindle.pretty")(options "")(descr "Huellas THT con pads ampliados"))
 )

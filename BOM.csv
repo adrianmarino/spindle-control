@@ -1,10 +1,10 @@
-Referencia;Cantidad;Valor / modelo;Ubicación;Comentario
-R1;1;1 kΩ ±1% 0,25 W;PCB;Serie de gate
-R2;1;47 kΩ ±1% 0,25 W;PCB;Pull-down gate a GND
-Q1;1;Infineon IRLZ44NPBF / IRLZ44N TO-220;PCB;G-D-S, VGS medido >=4,5 V
-D1;1;1N4007 DO-41;Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal;Cátodo (raya) a COIL_P, ánodo COIL_N
-K1;1;Omron G4A-1A-E DC12;Relay_G4A:G4A-1A-E_DC12;NO, 75 mA, Faston 6,35 mm potencia, sujeto a validación de carga y stock
-F1;1;Fusible rápido 250 mA provisional;PCB;Confirmar capacidad de corte DC y coordinación
-PF1;1;Portafusible 5x20 mm compatible;PCB;Footprint candidato Schurter 0031.8201, validar dimensiones físicas
-J1;1;Bornera 3 vías 5,08 mm;PCB;Pin 1 +12 V, 2 PWM, 3 GND
-EXT;1;Sistema de seguridad y potencia;Externo;Dimensionamiento, montaje y validación profesional pendientes
+Referencia;Cantidad;Modelo;Montaje
+Q1;1;onsemi 2N7000;TO-92 patas abiertas paso 2,54 mm
+U1;1;Vishay SFH615A-4;DIP-4 ancho 7,62 mm
+K1;1;Sanyou SFK-112DM;12 V verificar patrón 1 a 1
+R4;1;10 kΩ 1% 0,25 W;Axial paso 7,62 mm
+R1;1;330 Ω 1% 0,25 W;Axial paso 7,62 mm
+D1;1;1N4007;DO-41 paso 10,16 mm
+J1;1;Phoenix MKDS 1,5/3;Paso 5,08 mm
+F1;1;Schurter 0031.8201;Portafusible 5 x 20 mm
+F1 cartucho;1;F250 mA provisional;Verificar corte CC

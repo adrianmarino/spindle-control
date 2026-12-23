@@ -1,0 +1,4 @@
+(version 1)
+(rule "Ancho minimo de alimentacion y retorno"
+    (condition "A.NetClass == 'Alimentacion'")
+    (constraint track_width (min 1.5mm)))

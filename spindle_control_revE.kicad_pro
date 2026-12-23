@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 3.2,
-          "height": 3.6,
-          "width": 3.6
+          "drill": 1.8,
+          "height": 4,
+          "width": 4
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "E - prototipo"
+      "sch_revision": ""
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -661,8 +661,8 @@
     "top_level_sheets": [
       {
         "filename": "spindle_control_revE.kicad_sch",
-        "name": "Root",
-        "uuid": "fbca66f8-019e-4ee3-a44f-9541e668442f"
+        "name": "spindle_control_revE",
+        "uuid": "6a562d13-d2b9-4e39-a778-558df415761b"
       }
     ],
     "used_designators": "",
@@ -670,7 +670,7 @@
   },
   "sheets": [
     [
-      "fbca66f8-019e-4ee3-a44f-9541e668442f",
+      "6a562d13-d2b9-4e39-a778-558df415761b",
       "Root"
     ]
   ],
