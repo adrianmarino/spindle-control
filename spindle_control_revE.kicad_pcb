@@ -96,6 +96,7 @@
 		(property "Reference" "Q1"
 			(at -3 0 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "623f2b4b-21d1-489e-9d61-4d30848f3dee")
 			(effects
 				(font
@@ -105,8 +106,8 @@
 			)
 		)
 		(property "Value" "2N7000"
-			(at 2.54 2.79 270)
-			(layer "F.Fab")
+			(at 3.1 2.87 270)
+			(layer "F.SilkS")
 			(uuid "05f9e4e4-0bc4-4589-b2ca-6437d68ba49d")
 			(effects
 				(font
@@ -438,6 +439,7 @@
 		(property "Reference" "J1"
 			(at -4.5 0 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "e25b8c17-014c-4c85-8e0f-33b282caad06")
 			(effects
 				(font
@@ -447,8 +449,8 @@
 			)
 		)
 		(property "Value" "CNC"
-			(at 5.08 5.72 270)
-			(layer "F.Fab")
+			(at -3.86 3.85 0)
+			(layer "F.SilkS")
 			(uuid "b00cc1fe-6684-4b06-af67-1fbdefa26630")
 			(effects
 				(font
@@ -831,6 +833,7 @@
 		(property "Reference" "R4"
 			(at 3.8 -2.4 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "7ff4a564-c47c-41de-9606-28191182fc66")
 			(effects
 				(font
@@ -840,8 +843,8 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 3.81 2.37 0)
-			(layer "F.Fab")
+			(at -3.22 0.1 0)
+			(layer "F.SilkS")
 			(uuid "e7b09527-7179-407b-bebe-df9059954032")
 			(effects
 				(font
@@ -1040,6 +1043,7 @@
 		(property "Reference" "D1"
 			(at 5 -2.75 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "52faab0f-dee9-451a-9d2a-fd5b881880eb")
 			(effects
 				(font
@@ -1049,8 +1053,8 @@
 			)
 		)
 		(property "Value" "1N4007"
-			(at 5.08 2.47 0)
-			(layer "F.Fab")
+			(at 5.26 -2.78 0)
+			(layer "F.SilkS")
 			(uuid "3a8ce236-67e3-452e-bbf5-9964d7793c3a")
 			(effects
 				(font
@@ -1230,20 +1234,9 @@
 			(uuid "74647df7-c315-4393-9aaf-2b904d0ea614")
 		)
 		(fp_text user "K"
-			(at 0 -2.1 0)
+			(at 0.04 -2.68 0)
 			(layer "F.SilkS")
 			(uuid "cd616dc1-8ae9-462e-8f57-77f04954c5c5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(fp_text user "K"
-			(at 0 -2.1 0)
-			(layer "F.Fab")
-			(uuid "c6865209-5a34-4006-b0ed-d0fb357eb330")
 			(effects
 				(font
 					(size 1 1)
@@ -1411,6 +1404,7 @@
 		(property "Reference" "K1"
 			(at 0 -9.96 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "92a9c234-2f2c-4578-a493-51ede50106d6")
 			(effects
 				(font
@@ -1732,6 +1726,7 @@
 		(property "Reference" "U1"
 			(at 3.8 -3.76 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "4f5ad724-00bf-4bc7-98ed-571cff63565f")
 			(effects
 				(font
@@ -1743,6 +1738,7 @@
 		(property "Value" "SFH615A-4"
 			(at 3.81 4.87 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "aab5a27c-6ede-43a2-afcf-a04fd404f190")
 			(effects
 				(font
@@ -2091,10 +2087,10 @@
 		(at 113 66)
 		(descr "Fuseholder horizontal open, 5x20mm, 500V, 16A, Schurter 0031.8201, https://us.schurter.com/bundles/snceschurter/epim/_ProdPool_/newDS/en/typ_OGN.pdf")
 		(tags "Fuseholder horizontal open 5x20 Schurter 0031.8201")
-		(property "Reference" "F1"
-			(at -3.7 0 0)
+		(property "Reference" "F 250ma"
+			(at -3.09 -0.61 90)
 			(layer "F.SilkS")
-			(uuid "1ac99c29-3a01-43c5-9661-b3e9c935945c")
+			(uuid "93207074-9e75-4e34-aae8-c87beca5cd09")
 			(effects
 				(font
 					(size 0.9 0.9)
@@ -2105,7 +2101,8 @@
 		(property "Value" "F250mA *"
 			(at 11.25 6 0)
 			(layer "F.Fab")
-			(uuid "d6242c63-4911-4067-8d51-afdac787904a")
+			(hide yes)
+			(uuid "c76d676b-a162-4246-a867-a8eb8238979c")
 			(effects
 				(font
 					(size 1 1)
@@ -2118,7 +2115,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4c062acd-0f26-4400-8183-5516fe19aa29")
+			(uuid "11a3a440-a9c9-4534-8f59-7beb612bef9b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2131,7 +2128,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1b1f0d78-533a-42f8-8adc-1d9e8200adfe")
+			(uuid "4e28ca29-a5a5-4cf1-9fd3-1ec9909a7ae3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2351,6 +2348,7 @@
 		(property "Reference" "R1"
 			(at 10 0 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "a0052f5e-d138-4f4b-85b0-50c1aaf549eb")
 			(effects
 				(font
@@ -2362,6 +2360,7 @@
 		(property "Value" "330R"
 			(at 3.81 2.37 270)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "301aa5e7-7a27-48c4-bc0c-a62cfc1a99a8")
 			(effects
 				(font
@@ -2646,10 +2645,10 @@
 			)
 		)
 	)
-	(gr_text "330R"
-		(at 114.4 84.45 0)
+	(gr_text "12V"
+		(at 107.33 68.81 0)
 		(layer "F.SilkS")
-		(uuid "b4f4bcef-d4bb-40af-a996-5c63e9bd1daf")
+		(uuid "48602232-546f-4eb8-983b-75d72109ccc3")
 		(effects
 			(font
 				(size 0.81 0.81)
@@ -2657,10 +2656,10 @@
 			)
 		)
 	)
-	(gr_text "1:+12V  2:PWM  3:GND"
-		(at 116.6 86 0)
+	(gr_text "GND"
+		(at 107.87 86.87 0)
 		(layer "F.SilkS")
-		(uuid "48602232-546f-4eb8-983b-75d72109ccc3")
+		(uuid "b9ffd8ba-5cee-4207-a17a-d014eb1e118e")
 		(effects
 			(font
 				(size 0.81 0.81)
@@ -2679,32 +2678,10 @@
 			)
 		)
 	)
-	(gr_text "F1  5x20"
-		(at 128 72.7 0)
+	(gr_text "PWM"
+		(at 111.51 77.52 90)
 		(layer "F.SilkS")
-		(uuid "93a73f54-9b27-43f1-9bca-8dad12e584ac")
-		(effects
-			(font
-				(size 0.81 0.81)
-				(thickness 0.1296)
-			)
-		)
-	)
-	(gr_text "10k"
-		(at 140.2 64 0)
-		(layer "F.SilkS")
-		(uuid "b3b2c41a-b1e0-4a07-8280-664e872f7b7b")
-		(effects
-			(font
-				(size 0.81 0.81)
-				(thickness 0.1296)
-			)
-		)
-	)
-	(gr_text "2N7000"
-		(at 161.6 73.8 0)
-		(layer "F.SilkS")
-		(uuid "780a433e-301a-4407-a420-8c4dbf4c621e")
+		(uuid "1835e986-995d-44f8-a936-9a59775e1172")
 		(effects
 			(font
 				(size 0.81 0.81)
@@ -2713,7 +2690,7 @@
 		)
 	)
 	(gr_text "12 V DC     SFK-112DM"
-		(at 116 91.6 0)
+		(at 142.85 93 0)
 		(layer "F.SilkS")
 		(uuid "7727ef46-9260-4170-b61e-b2081a82a3b4")
 		(effects
@@ -2756,14 +2733,25 @@
 			)
 		)
 	)
-	(gr_text "SPINDLE   /   REV F"
-		(at 116 89 0)
+	(gr_text "SPINDLE \nCONTROL (REV F)"
+		(at 116.57 89.98 0)
 		(layer "F.SilkS")
 		(uuid "292dded5-6441-44ed-8eab-8175b4becbc0")
 		(effects
 			(font
 				(size 1.12 1.12)
 				(thickness 0.1792)
+			)
+		)
+	)
+	(gr_text "330\n"
+		(at 113.51 83.07 0)
+		(layer "B.Adhes")
+		(uuid "b4f4bcef-d4bb-40af-a996-5c63e9bd1daf")
+		(effects
+			(font
+				(size 0.81 0.81)
+				(thickness 0.1296)
 			)
 		)
 	)
