@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 1.8,
-          "height": 4,
-          "width": 4
+          "drill": 0.8,
+          "height": 1.27,
+          "width": 1.27
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -662,18 +662,13 @@
       {
         "filename": "spindle_control_revE.kicad_sch",
         "name": "spindle_control_revE",
-        "uuid": "6a562d13-d2b9-4e39-a778-558df415761b"
+        "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ],
     "used_designators": "",
     "variants": []
   },
-  "sheets": [
-    [
-      "6a562d13-d2b9-4e39-a778-558df415761b",
-      "Root"
-    ]
-  ],
+  "sheets": [],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {

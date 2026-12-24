@@ -2,7 +2,7 @@
 
 ## Rev F · Prototipo para banco
 
-[Abrir KiCad](spindle_control_revE.kicad_pro) · [Esquema](esquematico.pdf) · [Cobre](cobre.pdf) · [Serigrafía](serigrafia.pdf) · [Vista 3D](PCB_3D.png) · [Compras](LISTA_DE_COMPRAS.md)
+[Abrir KiCad](spindle_control_revE.kicad_pro) · [Esquema PDF](esquematico.pdf) · [Vista 3D](docs/kicad/pcb-3d.png) · [Cobre PDF](cobre.pdf) · [Serigrafía PDF](serigrafia.pdf) · [Lista de materiales](BOM.csv) · [Compras](LISTA_DE_COMPRAS.md)
 
 El PWM alimenta el LED del SFH615A-4 por R1 de 330 Ω. Se presuponen 5 V bajo una carga de unos 11,5 mA. La capacidad del puerto sigue pendiente de confirmación. La salida del opto carga la compuerta de Q1, que activa el Sanyou SFK-112DM. Con la señal abierta, R4 descarga la compuerta. D1 limita el pico de la bobina. La placa de 66 × 34 mm con esquinas de radio 4 mm y cuatro agujeros M3 usa pistas inferiores y masa común. Pendientes la verificación mecánica y las pruebas eléctricas. [Cálculos](REVISION_TECNICA.md) · [Ensayos](VALIDACION.md)
 
@@ -10,7 +10,7 @@ El PWM alimenta el LED del SFH615A-4 por R1 de 330 Ω. Se presuponen 5 V bajo un
 
 El [modelo STEP del Sanyou](Modelos_3D/SFK-112DM.step) se reconstruyó según el [plano de la serie SFK, página 2](https://www.makerhero.com/wp-content/uploads/2025/12/SFK-112DM-Datasheet.pdf#page=2). El acabado, chaflanes y perforaciones de los Faston son aproximados. Los STL se pueden consultar por separado para el [relé](Modelos_3D/SFK-112DM.stl), la [bornera Phoenix de la biblioteca KiCad](Modelos_3D/Bornera_J1.stl) y el [cartucho de fusible](Modelos_3D/Fusible_5x20.stl).
 
-Abrí el proyecto original spindle_control_revE.kicad_pro en KiCad 10. El nombre histórico se conserva para abrir la revisión F desde la misma ruta. El video y la biblioteca Omron corresponden a la revisión anterior.
+Abrí el proyecto KiCad desde el archivo enlazado arriba. El nombre del archivo conserva la designación anterior. Los archivos del video y la biblioteca Omron son material histórico.
 
 ## Interfaz de baja tensión
 
@@ -39,5 +39,17 @@ El circuito no detecta por sí solo un PWM pequeño o una salida atascada en alt
 
 Mantén la zona de potencia separada del control. Los terminales Faston de K1 necesitan soporte mecánico, aislamiento, protección contra contacto y alivio de tensión adecuados; no se deben adaptar como pistas de red sobre esta PCB. Un transformador/autotransformador de 110 V puede no aislar de la red. Las protecciones, el conductor de protección cuando corresponda, el cerramiento y la desconexión de emergencia deben diseñarse para la instalación real.
 
+
+## Esquema
+
+![Esquema Rev F con optoacoplador, MOSFET y relé Sanyou](docs/kicad/esquema.png)
+
+## Placa y cobre
+
+![Vista 3D de la PCB Rev F con relé, bornera y fusible](docs/kicad/pcb-3d.png)
+
+![Ruteo de cobre inferior de la PCB Rev F](docs/kicad/pcb.png)
+
+![Serigrafía superior con nombres, referencias y orientación de componentes](docs/kicad/serigrafia.png)
 
 Las pistas de alimentación y retorno miden 1,5 mm y las de señal 1 mm. [Cálculos de caída y distribución](REVISION_TECNICA.md#cobre-y-distribución-de-la-rev-f).
