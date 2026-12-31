@@ -5,6 +5,6 @@ K1;1;Sanyou SFK-112DM;12 V verificar patrón 1 a 1
 R4;1;10 kΩ 1% 0,25 W;Axial paso 7,62 mm
 R1;1;330 Ω 1% 0,25 W;Axial paso 7,62 mm
 D1;1;1N4007;DO-41 paso 10,16 mm
-J1;1;Phoenix MKDS 1,5/3;Paso 5,08 mm
+J1;1;Bornera horizontal 3P;Paso 5 mm · cuerpo 15,5 × 7,6 × 10 mm · pines cuadrados 0,9 mm
 F1;1;Schurter 0031.8201;Portafusible 5 x 20 mm
 F1 cartucho;1;F250 mA provisional;Verificar corte CC

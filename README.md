@@ -8,11 +8,13 @@ El PWM alimenta el LED del SFH615A-4 por R1 de 330 Ω. Se presuponen 5 V bajo un
 
 ![Relé, bornera y fusible](docs/kicad/pcb-3d.png)
 
-El [modelo STEP del Sanyou](Modelos_3D/SFK-112DM.step) se reconstruyó según el [plano de la serie SFK, página 2](https://www.makerhero.com/wp-content/uploads/2025/12/SFK-112DM-Datasheet.pdf#page=2). El acabado, chaflanes y perforaciones de los Faston son aproximados. Los STL se pueden consultar por separado para el [relé](Modelos_3D/SFK-112DM.stl), la [bornera Phoenix de la biblioteca KiCad](Modelos_3D/Bornera_J1.stl) y el [cartucho de fusible](Modelos_3D/Fusible_5x20.stl).
+El [modelo STEP del Sanyou](Modelos_3D/SFK-112DM.step) se reconstruyó según el [plano de la serie SFK, página 2](https://www.makerhero.com/wp-content/uploads/2025/12/SFK-112DM-Datasheet.pdf#page=2). El acabado, chaflanes y perforaciones de los Faston son aproximados. Los STL se pueden consultar por separado para el [relé](Modelos_3D/SFK-112DM.stl), la [bornera J1 de paso 5 mm](Modelos_3D/Bornera_J1.stl) y el [cartucho de fusible](Modelos_3D/Fusible_5x20.stl).
 
 Abrí el proyecto KiCad desde el archivo enlazado arriba. El nombre del archivo conserva la designación anterior. Los archivos del video y la biblioteca Omron son material histórico.
 
 ## Interfaz de baja tensión
+
+[J1](Modelos_3D/Bornera_J1.step) usa paso de 5 mm, taladros de 1,6 mm y pads de 3,6 mm. El cuerpo mide 15,5 × 7,6 × 10 mm y los pines cuadrados de 0,9 mm sobresalen 3,76 mm. La fila se modeló centrada. El paso es una decisión de diseño y el detalle de los tornillos y entradas es ilustrativo.
 
 J1 es la bornera definida por este diseño. **Su numeración no describe el pinout físico del puerto de la Genmitsu.** Identifica el conector y verifica las señales en la revisión real de la máquina antes de conectar nada.
 
